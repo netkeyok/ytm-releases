@@ -1,6 +1,6 @@
 # ytm-releases
 
-Последняя сборка: **0.1.56**
+Последняя сборка: **0.1.60**
 
 - APK: https://raw.githubusercontent.com/netkeyok/ytm-releases/main/ytm-latest.apk
-- SHA-256: `7d2c37ceecc07cc038ae6b454d011de12f25e0a7b80d93a2a0584c871f3a6cfd`
+- SHA-256: `0b3d6692a33e8e8032d3ae31ed21c5e220854c15254c74e0376aa0fcdb26c80f`
